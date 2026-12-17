@@ -1,0 +1,35 @@
+{
+ "app": "AutoScout24",
+ "domain": "autoscout24.com",
+ "page": "https://eddieatadapty.github.io/autoscout24-flow-rebuild/",
+ "scope": "flows",
+ "money": "not subscriptions: private sellers buy listing packages (Super, Turbo, TurboPlus) in the app; the Basis listing is free",
+ "langs": ["en", "de", "it"],
+ "flows": [
+  {"channel": "Meta", "country": "Germany", "headline": "The best deals from 2 million cars.", "paywall_opens_on": "the listing packages, Basis free and preselected, after two saved deals: “Selling your old car to pay for it? List it today.”", "note": "asks “What’s your budget?”; a ☆ on a deal turns on its price alert"},
+  {"channel": "Meta", "country": "Italy", "headline": "Changing your car? Start here.", "paywall_opens_on": "Turbo, after their listing is drafted: “Put your Audi where buyers look first”", "note": "asks “And the car you have now?”; their listing in your three selling steps, the price rated"},
+  {"channel": "YouTube", "country": "Germany", "headline": "Real cars, real prices. From €2,500.", "paywall_opens_on": "the package whose days fit when they need their next car, TurboPlus for this month: “Sell yours on the same clock”", "note": "asks “When do you need your next car?”"}
+ ],
+ "prices": {
+  "super": "14,99 € (7 days)", "turbo": "29,99 € (14 days)", "turboplus": "39,99 € (28 days)",
+  "per_day": "2,14 €, 2,14 €, 1,43 €", "basis": "free, 126 days",
+  "italy": "Super 24,99 €, Turbo 39,99 €, TurboPlus 49,99 € (3,57 €, 2,86 €, 1,79 € a day)",
+  "trial": "none",
+  "source": "German and Italian App Store in-app purchases; autoscout24.de/auto-verkaufen for Basis"
+ },
+ "asks": ["What’s your budget?", "And the car you have now?", "When do you need your next car?"],
+ "rebuild": "each install opens on the ad it came from, answers one question that leads to the car they already have, gets a first win, then meets your listing packages with a headline that names what they just did and the price per day",
+ "ideas": [
+  {"n": 1, "title": "Open on the ad’s promise", "screen": "Arrive", "outcome": "+5–10% activation"},
+  {"n": 2, "title": "Ask about the car they already have", "screen": "One question", "outcome": "+5–10% listings started"},
+  {"n": 3, "title": "A first win before any package", "screen": "First win", "outcome": "+10–20% listings started"},
+  {"n": 4, "title": "A package screen that names what they just did", "screen": "Packages", "outcome": "+5–15% package purchases"},
+  {"n": 5, "title": "Show the price per day", "screen": "Packages", "outcome": "+5–10% revenue per listing"}
+ ],
+ "outcome": {"cr": "+10–20% listings started", "arpu": "+5–10% revenue per listing"},
+ "findings": [
+  "Your ads buy buyers; the money in your app comes from private sellers’ listing packages",
+  "TurboPlus is your cheapest day (1,43 € against 2,14 € for Super and Turbo)",
+  "You don’t run Apple Ads today"
+ ]
+}
